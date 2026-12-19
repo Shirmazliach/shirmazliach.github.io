@@ -84,6 +84,14 @@
   .tcard:after { content:''; position:absolute; bottom:-13px; right:40px; width:0; height:0; border:13px solid transparent; border-bottom:0; border-top-color:#FAF7F2; }
   .who { font-size:15px; color:#2F2F2F; margin:24px 46px 34px 0; }
   .who:last-child { margin-bottom:0; }
+  .more summary { list-style:none; cursor:pointer; display:inline-block; font-size:17px; font-weight:500; color:#2F2F2F; border-bottom:2px solid #B84A22; padding-bottom:3px; margin-top:4px; }
+  .more summary::-webkit-details-marker { display:none; }
+  .more summary:focus-visible { outline:2px solid #B84A22; outline-offset:4px; border-radius:4px; }
+  .more .close-l { display:none; }
+  .more[open] .open-l { display:none; }
+  .more[open] .close-l { display:inline; }
+  .more-in { margin-top:34px; }
+  .more[open] summary { margin-bottom:0; }
   .cta { display:inline-block; background:#B84A22; color:#FAF7F2; text-decoration:none; font-size:19px; font-weight:500; padding:18px 46px; border-radius:26px; margin-top:10px; }
   .alt { display:block; margin-top:20px; font-size:16px; color:#56625F; line-height:1.6; }
   .alt a { color:#56625F; }
@@ -190,13 +198,50 @@
 </section>
 <section class="sand">
   <div class="tcard">
-    <p>הסדנה הזו היא המשהו שלא ידעתי שחסר לי אפילו. היה מדהים.</p>
+    <p>בזכות הסדנה יכולתי לבקש העלאה בשכר. לא יכולתי לעשות את זה בלי התהליכים והכלים שקיבלתי אצלך.</p>
   </div>
   <div class="who">משתתפת</div>
   <div class="tcard">
-    <p>בעקבות הסדנה שלך התחילו אצלי שינויים. אני עדיין שומרת את מה שעשינו בסדנה, מסתכלת עליו ונזכרת מה היה שם.</p>
+    <p>אני עושה היום דברים שפעם לא הייתי מעיזה. תודה רבה על סדנאות פרקטיות, מהנות, שגם משפיעות במציאות.</p>
   </div>
-  <div class="who">שבועיים אחרי הסדנה</div>
+  <div class="who">משתתפת</div>
+  <div class="tcard">
+    <p>זמן איכות עם האני שלי אחרי שבוע מטורף... שלוש שעות של קסם, ניתוק מהיום יום והתמקדות בעצמי.</p>
+  </div>
+  <div class="who">משתתפת</div>
+  <details class="more">
+    <summary><span class="open-l">עוד מה שאמרו ↓</span><span class="close-l">סגירה ↑</span></summary>
+    <div class="more-in">
+    <div class="tcard">
+      <p>במקום לרצות אחרים, ראיתי שאני מרצה יותר את עצמי, וזה בזכות הסדנה. תודה רבה!</p>
+    </div>
+    <div class="who">משתתפת</div>
+    <div class="tcard">
+      <p>הסדנה עזרה לי המון. הרגשתי כמו בן אדם חדש. הייתה לי תגובה אחרת לאנשים שאני באינטראקציה יום יומית איתם.</p>
+    </div>
+    <div class="who">משתתפת</div>
+    <div class="tcard">
+      <p>הסדנה ממש ישבה לי על העצב הנכון והזיזה משהו.</p>
+    </div>
+    <div class="who">משתתפת</div>
+    <div class="tcard">
+      <p>הסדנה הזו היא המשהו שלא ידעתי שחסר לי אפילו. היה מדהים.</p>
+    </div>
+    <div class="who">משתתפת</div>
+    <div class="tcard">
+      <p>בעקבות הסדנה שלך התחילו אצלי שינויים. אני עדיין שומרת את מה שעשינו בסדנה, מסתכלת עליו ונזכרת מה היה שם.</p>
+    </div>
+    <div class="who">משתתפת, שבועיים אחרי הסדנה</div>
+    <div class="tcard">
+      <p>בזכותך יש לי יותר זרימה.</p>
+    </div>
+    <div class="who">משתתפת</div>
+    <div class="tcard">
+      <p>היה מצוין ומאוד תרם.</p>
+    </div>
+    <div class="who">משתתפת</div>
+    </div>
+  </details>
 </section>
 
 
