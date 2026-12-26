@@ -54,6 +54,7 @@ body{margin:0;background:var(--turq);color:var(--ink);font:400 18px/1.65 Heebo,A
 h1,h2,.big{font-family:"Frank Ruhl Libre","David Libre",serif;font-weight:700;line-height:1.04;margin:0;text-wrap:balance}
 p{margin:0;max-width:34em}
 a,button{color:inherit;font:inherit}
+h2:focus{outline:none}
 :focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 .in{padding-inline:max(6vw,20px)}
 .line{display:block;width:100%;height:120px;overflow:visible}
@@ -147,6 +148,9 @@ a,button{color:inherit;font:inherit}
 #play svg{overflow:visible}
 #play .pa{display:none}.on #play .pl{display:none}.on #play .pa{display:block}
 blockquote{margin:0;font-size:21px;line-height:1.6;max-width:28em}
+.jump{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:22px;font-size:19px}.jump span{flex-basis:100%;margin-bottom:2px}
+.jump a,.jump button{padding:10px 0;min-height:44px;font-weight:500;background:none;border:0;cursor:pointer;text-decoration:underline;text-underline-offset:6px}
+body{transition:opacity .45s ease}body.breath{opacity:0}
 #try{margin-top:16px;font-size:16px;max-width:32em}
 @media(max-width:700px){#voice{grid-template-columns:minmax(0,1fr);gap:34px}#voice img{max-width:none}}
 </style>
@@ -162,6 +166,7 @@ blockquote{margin:0;font-size:21px;line-height:1.6;max-width:28em}
     <div id="try">
       <span id="st" aria-live="polite"></span>
     </div>
+    <nav class="jump" aria-label="מה אני מציעה"><span>אפשר להמשיך לסיפור שלי, או ישר אל:</span><a href="#shop">סדנת בוקר</a><a href="#group">קבוצה</a><a href="#one">ליווי אישי</a></nav>
   </div>
 </section>
 
@@ -187,6 +192,7 @@ blockquote{margin:0;font-size:21px;line-height:1.6;max-width:28em}
   <h2>הריצה עצמה הייתה דרך לא לפגוש את עצמי.</h2>
   <p>בהדרגה הבנתי שעצירה היא לא הפסקה מההתקדמות - היא מה שמאפשר להתקדם בפחות מאמץ, ולדעת לאן.</p>
   <p>היום אני מנחה קבוצות וסדנאות לאנשים שאיפשהו בדרך ויתרו קצת על עצמם.</p>
+  <nav class="jump" style="margin-top:44px" aria-label="מה אני מציעה, אחרי הסיפור"><span>אפשר להמשיך לקרוא, או ישר אל:</span><a href="#shop">סדנת בוקר</a><a href="#group">קבוצה</a><a href="#one">ליווי אישי</a></nav>
 </section>
 <section id="who" class="in">
   <h2>מי מגיע אליי</h2>
@@ -300,6 +306,7 @@ blockquote{margin:0;font-size:21px;line-height:1.6;max-width:28em}
     <p>בין מפגש למפגש דברים זזים בחיים - ובמפגש הבא עוקבים אחרי מה שהשתנה, ועובדים עם זה.</p>
     <p id="gdate"><b>הקבוצה הבאה מתחילה ביום שני, 22.2, בשעה 18:30.</b></p>
     <a class="btn" href="https://wa.me/972524565114?text=%D7%94%D7%99%D7%99%20%D7%A9%D7%99%D7%A8%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%A7%D7%91%D7%95%D7%A6%D7%94%20%D7%94%D7%93%D7%95-%D7%A9%D7%91%D7%95%D7%A2%D7%99%D7%AA">לפרטים בוואטסאפ</a>
+    <nav class="jump" style="margin-top:44px" aria-label="לעצור או לקרוא, מהקבוצה"><span>לא חייבים להחליט עכשיו. אפשר גם:</span><button data-from="group">לעצור שוב לעשר שניות</button><a href="#story">לקרוא את הסיפור שלי</a></nav>
   </div>
 </section>
 
@@ -310,7 +317,7 @@ blockquote{margin:0;font-size:21px;line-height:1.6;max-width:28em}
 #one p+p{margin-top:18px}
 #one ul{list-style:none;margin:0;padding:0;font-size:18px}
 #one li{padding-block:12px;border-top:1px solid #a9c9c4}
-#one a{display:inline-block;margin-top:20px;padding:15px 24px;border:2px solid var(--ink);font-size:19px;font-weight:500;text-decoration:none}
+#one div>a{display:inline-block;margin-top:20px;padding:15px 24px;border:2px solid var(--ink);font-size:19px;font-weight:500;text-decoration:none}
 #one small{grid-column:1/-1;font-size:15px;color:#4a5552}
 @media(max-width:700px){#one{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -328,6 +335,7 @@ blockquote{margin:0;font-size:21px;line-height:1.6;max-width:28em}
       <li>שיחת היכרות של 10 דקות, בחינם</li>
     </ul>
     <a href="https://wa.me/972524565114?text=%D7%94%D7%99%D7%99%20%D7%A9%D7%99%D7%A8,%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA">לתיאום שיחת היכרות בוואטסאפ</a>
+    <nav class="jump" style="margin-top:44px" aria-label="לעצור או לקרוא, מהליווי האישי"><span>לא חייבים להחליט עכשיו. אפשר גם:</span><button data-from="one">לעצור שוב לעשר שניות</button><a href="#story">לקרוא את הסיפור שלי</a></nav>
   </div>
   <small>זה לא טיפול רפואי או נפשי. מי שנמצא במשבר חריף - אפנה לאיש מקצוע מתאים.</small>
 </section>
@@ -427,6 +435,7 @@ function tick(now){
 function stayed(){
   state='stayed';draw($('l1'),0,0);B.classList.add('stayed');
   const w=DONE[mode()];$('t').textContent=w[0];$('s').textContent=w[1];$('go').hidden=false;
+  $('go').textContent=from?'לחזור לאן שהייתי':'אפשר להמשיך';$('go').href='#'+(from||'answer');
   answer('אם זה היה קל - יופי.','ואם משהו בפנים משך אותך הלאה כל הזמן - זה בדיוק מה שאני עובדת איתו.',0);
   later=setTimeout(()=>{if(state==='stayed'&&scrollY<40)$('s').textContent='עדיין כאן. אפשר להישאר כמה שרוצים.'},20000);
 }
@@ -443,7 +452,19 @@ const again=()=>{
   state='wait';scrollTo({top:0,behavior:'instant'});
   requestAnimationFrame(()=>requestAnimationFrame(()=>begin(false)));
 };
-$('again').onclick=again;
+// moving around the page: a short fade, like a breath, instead of a long scroll
+let from=null;
+const breathe=f=>{if(calm)return f();B.classList.add('breath');setTimeout(()=>{f();B.classList.remove('breath')},460)};
+const to=id=>$(id).scrollIntoView({behavior:'instant'});
+$('again').onclick=()=>{from=null;again()};
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.jump button'),a=e.target.closest('.jump a,#go[href]');
+  if(b){from=b.dataset.from;history.replaceState({y:scrollY},'');history.pushState({y:0},'');return breathe(again)}
+  if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;
+  e.preventDefault();const id=a.hash.slice(1),y=scrollY;from=null;
+  breathe(()=>{history.replaceState({y},'');history.pushState({id},'','#'+id);to(id);const h=$(id).querySelector('h2');if(h&&id!=='answer'){h.tabIndex=-1;h.focus({preventScroll:true})}});
+});
+addEventListener('popstate',e=>{const v=e.state;if(v)breathe(()=>v.id?to(v.id):scrollTo({top:v.y,behavior:'instant'}))});
 document.hidden?state='away':begin(false);
 
 // voice: plays only on a click. The ring keeps moving through the silence, so nobody thinks it broke.
